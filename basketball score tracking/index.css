@@ -1,0 +1,216 @@
+*{
+    box-sizing: border-box;   
+    padding:0;
+    margin:0; 
+}
+
+body {
+    margin: 0;
+}
+
+.nav{
+    width: 100%;
+    height: 40px; 
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding:5px;    
+}
+
+.reset-btn{
+    width:30px;
+}
+.nav svg{
+    width: 30px;
+    height:30px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+form{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+    position: relative;
+}
+
+
+form input{
+    width: 100px;
+    outline: none;
+    padding: 2px 5px;
+}
+
+input:focus{
+    outline: none;
+}
+
+form label{
+    font-size: 15px;
+    font-weight: bold;
+    
+}
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width:100vw;
+
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width:100%;
+    height: 100%;
+    background-color: gray;
+    padding:40px 10px;
+}
+
+
+h3{
+    color: white;
+}
+
+.card-body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 30vw;
+    height: 50%;
+}
+
+.card-body span{
+    color: white;
+    text-align: center;
+    width: 100%;
+    font-size: 60px;
+
+}
+
+
+.card-footer{
+    margin: 5px;
+    width: 70%;
+    
+}
+
+.card-header{
+    width: 70%;
+    height: 25%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+
+.list-group{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 20px;
+}
+
+.list-group .list-item{
+    list-style-position: inside;
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* .card-header .list-group{
+    
+}
+
+.card-footer .list-group{
+
+} */
+
+.card-header .list-group .list-item{
+    background-color: white;
+    border-radius: 50%;
+    width: 45px;
+    aspect-ratio: 1 / 1;
+}
+
+.card-footer .list-group .list-item{
+    width: 50px;
+    aspect-ratio: 1 / 1;
+    background-color: white;    
+    border-radius: 10%;
+}
+.list-item button{
+    all:unset;
+    width: 90%;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    
+    }
+
+button.red{
+        background-color: #9F1239;
+
+}
+
+button.green{
+        background-color: #065F46;
+
+}
+
+button.blue{
+        background-color: #075985;
+
+}
+
+button.purple{
+        background-color: #5B21B6
+
+}
+
+button:hover, .list-item:hover, .submition:hover{
+    cursor: pointer;
+     filter:brightness(1.2);
+     /*any*/
+     opacity: 0.7;
+}
+
+.reset-btn, .submition{
+    width: 80px;
+    height: 30px;
+    border-radius:3px;
+    text-align: center;
+    color: white;
+    border: none;
+    background-color: #075985;
+    
+}
+
+
+.nav span{
+    position: absolute;
+    width: 90px;
+    height: 20px;
+    background-color: #D1D5DB;
+    padding: 1px 6px;
+    font-size: 15px;
+    top: 90%;
+    left: 43%;
+    opacity: 0;
+    transition: opacity 0.1s;
+}
+
+.reset-btn:hover span{
+    opacity: 1;
+}
+

@@ -1,0 +1,79 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="nav">
+                <form action="#" class="form">
+                    <label for="First Team">First Team:</label>
+                    <input type="text" id="First Team" name="fteam">
+                    <label for="Second Team">Second Team:</label>
+                    <input type="text" id="Second Team" name="steam">
+                    <input type="submit" class="submition" value="Confirm">
+                    <button class="reset-btn">Reset</button>
+                </form>
+                   
+        </div>
+        <div class="container">
+            <div id="card-one" class="card">
+                <div class="card-header">
+                    <ul class="list-group">
+                        <li class="list-item">
+                            <button class="red"></button>
+                        </li>
+                        <li class="list-item">
+                            <button class="green"></button>
+                        </li>
+                        <li class="list-item">
+                            <button class="blue"></button>
+                        </li>
+                        <li class="list-item">
+                            <button class="purple"></button>
+                        </li>
+                    </ul>
+                    <h3 class="steam">HOME</h3>
+                </div>
+                <div class="card-body">
+                    <span class="score">0</span>
+                </div>
+                <div class="card-footer">
+                    <ul class="list-group">
+                        <li class="list-item one-point" data-point="1">+1</li>
+                        <li class="list-item two-point" data-point="2">+2</li>
+                        <li class="list-item three-point" data-point="3">+3</li>
+                    </ul>
+                </div>
+            </div>
+            <div id="card-two" class="card">
+                <div class="card-header">
+                   <ul class="list-group">
+                        <li class="list-item">
+                            <button class="red"></button>
+                        </li>
+                        <li class="list-item">
+                            <button class="green"></button>
+                        </li>
+                        <li class="list-item">
+                            <button class="blue"></button>
+                        </li>
+                        <li class="list-item">
+                            <button class="purple"></button>
+                        </li>
+                    </ul>
+                    <h3 class="fteam">Guest</h3>
+                </div>
+                <div class="card-body">
+                    <span class="score">0</span>
+                </div>
+                <div class="card-footer">
+                    <ul class="list-group">
+                        <li class="list-item one-point" data-point="1">+1</li>
+                        <li class="list-item two-point" data-point="2">+2</li>
+                        <li class="list-item three-point" data-point="3">+3</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
